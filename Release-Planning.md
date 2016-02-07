@@ -1,3 +1,1 @@
-Plan on completing basics first eg. add/edit/bidding and deal with user details later 
-
-Edit this to add which specific use cases will come first in proj no. 4 and whatever's left in part 5. 
+Plan the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5. This plan will likely evolve and should be maintained up-to-date 
