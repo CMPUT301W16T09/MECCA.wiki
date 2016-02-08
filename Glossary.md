@@ -41,5 +41,9 @@
 
 Numbers 1-4 accessed Feb 6, 2016 and the rest were accessed Feb 7, 2016 
 
+## Information Sources
+
+*[[Wiki Art|http://www.wikiart.org/]]
+
 
 
