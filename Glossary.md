@@ -39,11 +39,11 @@
 <a name="username">16</a>. [[Merriam Webster|http://www.merriam-webster.com/dictionary/username]]     
 <a name="password">17</a>. [[Merriam Webster|http://www.merriam-webster.com/dictionary/password]]
 
-Numbers 1-4 accessed Feb 6, 2016 and the rest were accessed Feb 7, 2016 
+No. 1-4 accessed Feb 6, 2016 and No. 5-17 accessed Feb 7, 2016 
 
-## Information Sources
+### Information Sources
 
-*[[Wiki Art|http://www.wikiart.org/]]
++[[Wiki Art|http://www.wikiart.org/]]
 
 
 
