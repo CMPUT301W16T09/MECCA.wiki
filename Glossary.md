@@ -1,4 +1,4 @@
-
+##Terminology
 | Term          | Definition                                                                                                                                      |
 |---------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
 | User          | A person who uses or operates the app<sup>[1](#user)</sup>                                                                                                           |
@@ -43,7 +43,7 @@ No. 1-4 accessed Feb 6, 2016 and No. 5-17 accessed Feb 7, 2016
 
 ### Information Sources
 
-+[[Wiki Art|http://www.wikiart.org/]]
+[[Wiki Art|http://www.wikiart.org/]]
 
 
 
