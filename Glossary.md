@@ -20,7 +20,7 @@
 | Username      | A unique sequence of characters that identifies a User when logging into the app<sup>[16](#username)</sup>                                                                |
 | Password      | A secret series of numbers or letters that allows the User to log into the app<sup>[17](#password)</sup>                                                                      |
  
-                                                                         
+##References                                                                         
 <a name="user">1</a>. [[Oxford Dictionary|http://www.oxforddictionaries.com/definition/english/user]]  
 <a name="owner">2</a>. [[Merriam Webster|http://www.merriam-webster.com/dictionary/owner]]  
 <a name="borrower">3</a>. [[Oxford Dictionary|http://www.oxforddictionaries.com/definition/american_english/borrower]]  
