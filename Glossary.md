@@ -15,7 +15,7 @@
 | Decline       | When an Owner refuses a bid placed upon an item. Additionally, if an item receives multiple bids when one bid is accepted the rest are declined<sup>[11](#decline)</sup> |
 | Returned      | When the item is given back to the Owner by the Borrower<sup>[12](#return)</sup>
 | Notifications | After a bid is placed on an item, the Owner is informed of the bid placed<sup>[13](#notif)</sup>                                                                       |
-| Inventory     | A complete list of items the Owner currently has listed<sup>[14](#inventory)</sup>                                                               |
+| Inventory/Listing     | A complete list of items the Owner currently has listed<sup>[14](#inventory)</sup>                                                               |
 | User Profile  | Information about a single User, including data such as name, phone number, email address etc.<sup>[15](#profile)</sup>                                                  |
 | Username      | A unique sequence of characters that identifies a User when logging into the app<sup>[16](#username)</sup>                                                                |
 | Password      | A secret series of numbers or letters that allows the User to log into the app<sup>[17](#password)</sup>                                                                      |
