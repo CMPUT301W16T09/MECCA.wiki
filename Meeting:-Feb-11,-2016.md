@@ -26,7 +26,7 @@ Attendance: Everyone is here (Ian, Chaitali, Mercy, Alanna, Colleen, Emma).
 <ul><li>Models: Things that store data. Inventory, user.</li>
 <li>Views: Stuff that is being displayed. List views, etc. Activities.</li>
 <li>Controllers: Interfaces. Forces activity to have those methods.</li></ul>
-<br>Ian: On diagram, (you are) thinking of it as view, but has controller stuff inside of it. Triangle patterns of MVC emerge on diagram. Or at least MV.
+Ian: On diagram, (you are) thinking of it as view, but has controller stuff inside of it. Triangle patterns of MVC emerge on diagram. Or at least MV.
 <br>Ian: Sometimes an activity will fill two roles, so won't have that "triangle". Think about what the activity is actually doing. Some are just looking at stuff. Some will be doing ex: setting things, updating. View + controller: mash up of activities. Model: List view. Adapter will be calling stuff like notify data set change.
 <br><br>**Any other questions?**
 <br>MECCA: Testing. How do we test ex: search when we don't know how to implement?
