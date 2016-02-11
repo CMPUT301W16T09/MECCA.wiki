@@ -2,10 +2,10 @@
 
 1. **Feb 15-21:**    
 
-US. 01.02.01: 
-US 01.01.01: As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
-US 01.05.01:
-US 01.04.01:
+* US. 01.02.01: 
+* 01.01.01: As an owner, I want to add a thing in my things, each denoted with a clear, suitable description.
+* US 01.05.01:
+* US 01.04.01:
 
 2. **Feb 22-28:**    
 US 02.01.01:
