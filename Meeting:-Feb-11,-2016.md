@@ -9,7 +9,7 @@ Attendance: Everyone is here (Ian, Chaitali, Mercy, Alanna, Colleen, Emma).
 <br>MECCA: We're currently using arrows. Will add green highlights and notes.
 <br>Ian: Data in images should be persistent. Ex: Add an item; should show up in list of items. Make it flow/have continuity. Otherwise, looks okay. Would be preferable to have all mockups and storyboard on same image.
 <br>Use cases: Link to google doc.
-<br>Ian: That's fine. Can make whole project private. (Can do what we want to keep things private.)
+<br>Ian: That's fine.
 <br>Test cases: Link to codeshare. One for each case.
 <br>Ian: Might want more later for your own use. This is okay for now. Eventually, need to put this all into a project. Put in test folder. Link to those files in use cases. For now, this is fine.
 <br>MECCA: Just finishing formatting use cases.
