@@ -1,1 +1,1 @@
-Add Interface mockup
+Link to UI Mockup: https://github.com/CMPUT301W16T09/MECCA/blob/master/docs/UserInterface.pdf
