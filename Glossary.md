@@ -46,4 +46,9 @@ No. 1-4 accessed Feb 6, 2016 and No. 5-17 accessed Feb 7, 2016
 [[Wiki Art|http://www.wikiart.org/]]
 
 
+##License 
+
+https://github.com/CMPUT301W16T09/MECCA/blob/master/LICENSE.txt
+
+
 
